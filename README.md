@@ -48,7 +48,4 @@ I'm looking for **internship and entry-level roles** in AI, computer vision and 
 
 ## 📈 GitHub Stats
 
-![Smriti's GitHub stats](https://github-readme-stats.vercel.app/api?username=Smritisingh15s&show_icons=true&count_private=true&include_all_commits=true&theme=default)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Smritisingh15s&layout=compact)
-
 ![GitHub streak](https://streak-stats.demolab.com?user=Smritisingh15s)
