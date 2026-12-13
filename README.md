@@ -1,5 +1,4 @@
 <h1 align="center">Hi, I'm Smriti 👋</h1>
-
 <p align="center">
   <b>Software Engineer at Ethara AI · B.Tech CSE (Artificial Intelligence)</b><br>
   I build things that <i>see</i>, <i>listen</i> and <i>respond</i>: computer-vision apps, AI assistants and full-stack web tools.
